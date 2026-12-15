@@ -6,6 +6,6 @@ Here I'll (try to) keep track of relevant documentation regarding the developmen
 
 As first activity, I'm working in a [Proposal for Research Plan/Project](Research-Plan-Draft.md), that you'll find in this repository.
 
-===
+---
 
 AMP
