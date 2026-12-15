@@ -2,19 +2,17 @@
 
 2026-12-15 / Antonio Martínez Picar
 
-[TOC]
-
 ## Research questions
 
 The thesis asks whether ground-based solar radio observing systems can be run as a sustainable, measurable operational service, and whether that service improves space weather nowcasting. This is a first draft: numeric targets are placeholders (X, Y) to be set with stakeholders and baseline data.
 
 **<ins>Main question</ins>**: To what extent can heterogeneous ground-based solar radio observing systems be operated as a sustainable, measurable operational service, and does such a service improve space weather nowcasting compared with existing practice?
 
-**SQ1, infrastructure**: Can a common service layer (standardised data model, cross-calibration, automated monitoring) integrate heterogeneous instruments into one product that outperforms any single instrument, at acceptable marginal effort per added instrument?
+**SQ1 – Infrastructure**: Can a common service layer (standardised data model, cross-calibration, automated monitoring) integrate heterogeneous instruments into one product that outperforms any single instrument, at acceptable marginal effort per added instrument?
 
-**SQ2, management**: Does adopting a lightweight, adapted service-management framework (for example ITIL-based) improve the operational reliability and long-term sustainability of a scientific radio observation service compared with ad hoc operation?
+**SQ2 – Management**: Does adopting a lightweight, adapted service-management framework (for example ITIL-based) improve the operational reliability and long-term sustainability of a scientific radio observation service compared with ad hoc operation?
 
-**SQ3, performance**:
+**SQ3 – Performance**:
 
 - (a) Can a defined set of service metrics (availability, latency, completeness, data quality, scientific usefulness) be measured automatically and reliably distinguish healthy from degraded operation?
 - (b) Does the resulting product improve detection or early warning of defined event classes relative to baseline sources?
